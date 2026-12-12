@@ -1,0 +1,5 @@
+.DS_Store
+*.vcd
+*.fst
+simv
+*.out
